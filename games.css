@@ -1,0 +1,121 @@
+.games-page .inner-header,
+.games-page .inner-header .header {
+  height: 380px;
+  min-height: 380px;
+}
+
+.games-page .inner-hero {
+  min-height: 286px;
+  padding: 70px 40px 50px;
+  animation: aboutCardFloat 10s infinite 5s;
+}
+
+.page-section .boxes {
+  max-width: 1220px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  justify-content: center;
+  gap: 30px;
+}
+
+.page-section .boxes > article {
+  flex: 1 1 280px;
+  max-width: 350px;
+  min-height: 470px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(36, 33, 67, .08);
+  border-radius: 20px;
+  background: #bc9fb2;
+  box-shadow: 10px 10px 20px rgba(36, 33, 67, .08);
+}
+
+.page-section .boxes > article h2 {
+  padding: 20px 20px 8px;
+  text-align: center;
+  color: #0a0827;
+  font-size: 30px;
+}
+
+.page-section .boxes > article b {
+  display: block;
+  padding: 0 20px 12px;
+  text-align: center;
+  color: #777;
+  font-size: 15px;
+  font-weight: normal;
+}
+
+.page-section .boxes > article > a {
+  order: 3;
+  height: 280px;
+  margin-top: auto;
+  overflow: hidden;
+}
+
+.page-section .boxes > article > a img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: aboutCardFloat 10s infinite 5s;
+}
+
+.page-section .boxes > article b:last-child {
+  order: 4;
+  padding: 14px 20px 20px;
+  color: #242143;
+  line-height: 1.6;
+
+}
+@keyframes aboutCardFloat {
+  from {
+    opacity: 0;
+    transform:rotate(-2deg);
+    background-color: #da62ed;
+    transition:2s;
+    scale: 0.2;
+    box-shadow: 50px 50px 50px rgba(224, 11, 11, 0.722);
+  }
+  to {
+    opacity: 1;
+    transform:rotate(-2deg);
+    background-color: #672158;
+    transition:4s;
+    scale:0.8;
+    box-shadow: 10px 10px 10px rgba(0,0,0,0.5);
+  }
+}
+
+
+
+@media (max-width: 760px) {
+  .games-page .inner-header,
+  .games-page .inner-header .header {
+    height: 260px;
+    min-height: 260px;
+  }
+
+  .games-page .inner-hero {
+    min-height: 260px;
+  }
+
+  .page-section .boxes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .page-section .boxes > article {
+    flex: 0 0 auto;
+    width: min(350px, 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-section .boxes > article,
+  .page-section .boxes > article > a img {
+    animation: none;
+  }
+}
